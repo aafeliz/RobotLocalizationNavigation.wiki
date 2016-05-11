@@ -1,6 +1,7 @@
 # Robot Localization
 
 ## Introduction:
+Localization consist of several elements. Beacons with set location that broadcast their location, and the robot being able to detect the distance from the beacon.
 
 ## Kalman Filter:
 The Kalman filter is a set of mathematical equations that provides an efficient computational (recursive) means to estimate the state of a process, in a way that minimizes the mean of the squared error. The filter supports estimations of past, present, and even future states, and it can do so even when the precise nature of the modeled system is unknown.
