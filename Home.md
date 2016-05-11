@@ -8,6 +8,8 @@ Several key mathematical concepts were implemented like the Gaussian Kernel, Par
 
 ## TODO:
 * Join both navigation and localization simulations.
+* Use a circle point intersect method to navigate to locations without touching the actual vertex on an obstacle with the circle center centered at the robots center.
 * Fix navigation vitices indexing causing crashes.
+* 
 
 ## References:
