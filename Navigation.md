@@ -1,3 +1,4 @@
 # Robot Navigation
 
 ## Introduction
+Navigation consisted of a robots ability to navigate in a predefined and set map. However the maps obstacles will initially be generated at random location and random shapes. The robot will then go on to plan and execute a path trajectory that will get robot to set user location.
